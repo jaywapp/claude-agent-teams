@@ -1,5 +1,8 @@
 # claude-agent-teams
 
+> [!NOTE]
+> This repository is no longer maintained. Its contents stay available, but there will be no further changes. (2026-12-28)
+
 AI agent team definitions monorepo.
 
 ## Teams
